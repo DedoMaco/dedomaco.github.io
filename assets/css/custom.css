@@ -1,0 +1,19 @@
+/* The site's own look, loaded after the theme's stylesheet. */
+
+/* Larger recipe text */
+.content {
+  font-size: 1.2rem;
+}
+
+#post-list .card-text.content,
+.post-meta,
+figcaption {
+  font-size: 1rem;
+}
+
+/* Lighter text and grey on the dark background.
+   ":root:root" outranks the theme's own colour rules. */
+:root:root {
+  --text-color: #d2d3d4;
+  --text-muted-color: #b4b4b4;
+}
