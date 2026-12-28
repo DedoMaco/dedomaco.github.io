@@ -52,7 +52,7 @@ module RecipeData
       'image' => image && ["#{base}#{File.join(post.data['media_subpath'].to_s, image)}"],
       'author' => { '@type' => 'Person', 'name' => site.config.dig('social', 'name') },
       'datePublished' => post.date.iso8601,
-      'description' => plain(post.data['excerpt'].to_s.gsub(/\{:.*?\}/, '')),
+      'description' => post.data['excerpt'].to_s,
       'recipeCategory' => post.data['categories'].drop(1).join(', '),
       'keywords' => post.data['tags'].join(', '),
       'inLanguage' => site.config['lang'],

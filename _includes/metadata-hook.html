@@ -3,3 +3,6 @@
 {% if page.recipe_json %}
   <script type="application/ld+json">{{ page.recipe_json }}</script>
 {% endif %}
+{% if page.sitemap == false %}
+  <meta name="robots" content="noindex, follow">
+{% endif %}

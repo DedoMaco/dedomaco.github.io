@@ -34,8 +34,8 @@ url: 'https://dedomaco.github.io'
 github:
   username: DedoMaco             # change to your github username
 
-twitter:
-  username: twitter_username            # change to your twitter username
+# twitter:
+#   username:            # your twitter username, when there is one
 
 social:
   # Change to your full name.
@@ -84,6 +84,9 @@ cdn:
 
 # the avatar on sidebar, support local or CORS resources
 avatar: /assets/img/avatar.jpg
+
+# The picture shown when the home page or another page without its own photo is shared
+social_preview_image: /assets/img/posts_images/festive-bread/festive-bread-post.jpeg
 
 # boolean type, the global switch for ToC in posts.
 toc: true
