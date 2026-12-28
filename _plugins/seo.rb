@@ -29,3 +29,12 @@ end
 Jekyll::Hooks.register :site, :pre_render do |site|
   site.pages.each { |page| page.data['sitemap'] = false if page.data['layout'] == 'tag' }
 end
+
+# The theme always calls the home page by the site's name. Use the title from
+# index.html instead; the name in the sidebar stays as it is.
+Jekyll::Hooks.register :pages, :post_render do |page|
+  next unless page.data['layout'] == 'home' && page.data['title'] && page.output
+
+  title = page.data['title'].to_s.gsub('&', '&amp;').gsub('<', '&lt;')
+  page.output = page.output.sub(%r{<title>.*?</title>}m) { "<title>#{title}</title>" }
+end
