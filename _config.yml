@@ -50,7 +50,7 @@ social:
     # - https://www.facebook.com/username
     # - https://www.linkedin.com/in/username
 
-google_site_verification:               # fill in to your verification string
+google_site_verification: 3uf9qwMTjUtgMeOV5Avtw3ONs3DW7du2-iXqFG_HWAE   # Google Search Console; keep it
 
 # ↑ --------------------------
 # The end of `jekyll-seo-tag` settings
