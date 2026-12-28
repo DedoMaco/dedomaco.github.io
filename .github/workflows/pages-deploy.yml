@@ -60,6 +60,11 @@ jobs:
         run: |
           bundle exec htmlproofer _site --disable-external --check-html --allow_hash_href
 
+      - name: Shrink photos
+        run: |
+          command -v convert || { sudo apt-get update && sudo apt-get install -y imagemagick; }
+          bash tools/optimize-images.sh "_site${{ steps.pages.outputs.base_path }}"
+
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:
